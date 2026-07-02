@@ -316,18 +316,6 @@
   .sched-theme{ font-size:14.5px; font-weight:600; color:var(--ink);}
   .sched-deliv{ font-size:14px; color:var(--ink-soft);}
 
-  /* ============ SLIDE FINAL ============ */
-  .final-wrap{ flex:1; display:flex; align-items:center; gap:60px; }
-  .final-text{ flex:1; }
-  .final-text h1{ font-family:var(--font-display); font-weight:700; font-size:42px; line-height:1.2; letter-spacing:-.01em;}
-  .final-text p.lede{ margin-top:20px; font-size:16.5px; max-width:100%; }
-  .final-highlight{
-    margin-top:28px;
-    padding:22px 26px;
-    border-radius:var(--radius-md);
-    background:var(--bg);
-    display:flex; gap:16px; align-items:flex-start;
-  }
   .final-highlight p{ font-size:15px; line-height:1.55; color:var(--ink);}
   .final-highlight p b{ color:var(--purple); }
   .final-art{ flex:0.7; height:460px; position:relative; }
